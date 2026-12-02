@@ -23,7 +23,6 @@ The ten-year rolling top-three portfolio had the highest annualized net return a
 - Compare expanding and ten-year rolling training histories. Each test year uses prior validation months to tune ranking models by monthly NDCG@30. Refit on available history before scoring that year's stocks.
 - Compare XGBoost and LightGBM ranking and regression models, other baselines, and the effect of adding out-of-sample Ridge predictions. Evaluate market-cap, equal-weight, rank-weight, and other portfolio rules across fee and missing-return scenarios.
 
-This is an independent extension of [*ML-based Alpha Ranking and Portfolio Optimization*](https://tfa-epfl.ch/research/papers/ml_alpha_ranking_portfolio.pdf) by François Goybet, Gavriil Kharkhordine, and Haocong Li. The study focuses on ranking and portfolio rules. The historical period was examined during prior experiments, and the OSAP release still needs a full point-in-time audit. Simulated returns assume idealized month-end execution.
 
 ## Run the notebook
 
